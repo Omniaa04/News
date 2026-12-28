@@ -1,0 +1,32 @@
+{
+  "home": "Home",
+  "goodMorning": "Good Morning\nHere is Some News For You",
+  "viewAll": "View All",
+  "search": "Search",
+  "newsApp": "News App",
+  "goToHome": "Go To Home",
+  "theme": "Theme",
+  "dark": "Dark",
+  "light": "Light",
+  "language": "Language",
+  "general": "General",
+  "business": "Business",
+  "sports": "Sports",
+  "technology": "Technology",
+  "entertainment": "Entertainment",
+  "health": "Health",
+  "science": "Science",
+  "somethingWentWrong": "Something went wrong",
+  "noNews": "No News List Found",
+  "tryAgain": "Try Again",
+  "viewFullArticle": "View Full Article",
+  "byAuthor": "By: {author}",
+  "unknownAuthor": "Unknown",
+  "@byAuthor": {
+    "placeholders": {
+      "author": {
+        "type": "String"
+      }
+    }
+  }
+}
